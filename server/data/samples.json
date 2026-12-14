@@ -1,0 +1,20 @@
+[
+  {
+    "id": "sample-cs-backend",
+    "label": "CS Junior (Backend & APIs)",
+    "targetJd": "Seeking a Backend Software Engineer Intern with Python, FastAPI or Node.js, PostgreSQL, Docker, REST APIs, and automated testing experience.",
+    "resumeText": "AARAV SHARMA\naav.sharma@university.edu | github.com/aaravsharma | linkedin.com/in/aaravsharma\n\nEDUCATION\nB.Tech in Computer Science & Engineering, State Institute of Technology (Expected May 2027) | GPA: 8.7/10\n\nSKILLS\nLanguages: Python, JavaScript, SQL, C++\nFrameworks & Tools: Node.js, Express, React, PostgreSQL, Git, HTML/CSS\n\nPROJECTS\nCampus Event Hub | Node.js, Express, PostgreSQL, React\n- Built REST APIs for event registration and role-based check-in handling 1,200+ student signups with 99.4% uptime.\n- Designed normalized PostgreSQL tables and cut feed query latency by 42% using indexing.\n\nSmart Expense Tracker | Python, SQL\n- Created a CLI and web ledger to categorize transactions and export monthly CSV summaries.\n- Worked on backend logic and database scripts.\n\nEXPERIENCE\nWeb Development Intern, FinTech Lab (Summer 2025)\n- Developed responsive React dashboard widgets and integrated REST endpoints with JWT authentication.\n- Participated in Agile sprint reviews and fixed 18 UI/API bugs."
+  },
+  {
+    "id": "sample-data-science",
+    "label": "Data Science Fresher",
+    "targetJd": "Looking for a Junior Data Scientist / ML Engineer skilled in Python, Scikit-learn, PyTorch, SQL, Docker, FastAPI, and A/B testing.",
+    "resumeText": "PRIYA NAIR\npriya.nair@email.com | github.com/priyanair-ds | linkedin.com/in/priyanair\n\nEDUCATION\nB.S. in Data Science & Statistics, National University (May 2026) | GPA: 3.82/4.0\n\nSKILLS\nPython, SQL, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Tableau, Git, Statistics, Hypothesis Testing\n\nPROJECTS\nCustomer Churn Prediction Pipeline | Python, Scikit-learn, Pandas, SQL\n- Trained an XGBoost and Logistic Regression classifier on 70,000 telecom records, improving recall by 19% over baseline.\n- Engineered 14 behavioral features from SQL transaction logs and visualized risk segments in Tableau.\n\nRetail Demand Forecasting | Python, Pandas, Statistics\n- Built time-series regression models reducing weekly inventory forecast error (MAPE) from 18.4% to 11.2%.\n\nEXPERIENCE\nData Analytics Intern, E-Commerce Co. (May 2025 - Aug 2025)\n- Analyzed funnel drop-offs across 45,000 weekly sessions using SQL and A/B testing, driving a 6.5% checkout lift.\n- Automated weekly KPI reporting dashboards."
+  },
+  {
+    "id": "sample-fullstack-ai",
+    "label": "Full-Stack & AI Builder",
+    "targetJd": "AI Application Engineer: TypeScript, React, Python, FastAPI, NLP/LLMs, RAG, Docker, PostgreSQL, Automated Testing.",
+    "resumeText": "ROHAN VERMA\nrohan.verma@devmail.io | github.com/rohanverma | rohanverma.dev\n\nEDUCATION\nB.E. in Information Technology (2026) | GPA: 8.9/10\n\nSKILLS\nTypeScript, JavaScript, React, Next.js, Python, Node.js, TailwindCSS, MongoDB, Git, REST APIs\n\nPROJECTS\nStudyMate RAG Assistant | Python, React, TypeScript, LLM\n- Built a PDF lecture summarizer using vector embeddings and prompt engineering, serving 350 beta students.\n- Implemented streaming chat responses and citation highlights in React.\n\nReal-Time Code Collab | Node.js, React, MongoDB\n- Engineered collaborative code rooms with WebSockets and syntax highlighting.\n- Helped teammates deploy the frontend on Vercel."
+  }
+]

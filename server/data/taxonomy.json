@@ -1,0 +1,58 @@
+{
+  "categories": {
+    "Languages & Core": [
+      { "id": "esco-python", "name": "Python", "aliases": ["python", "python3", "py"] },
+      { "id": "esco-javascript", "name": "JavaScript", "aliases": ["javascript", "js", "es6", "ecmascript"] },
+      { "id": "esco-typescript", "name": "TypeScript", "aliases": ["typescript", "ts"] },
+      { "id": "esco-java", "name": "Java", "aliases": ["java", "jdk", "jvm"] },
+      { "id": "esco-cpp", "name": "C++", "aliases": ["c++", "cpp"] },
+      { "id": "esco-sql", "name": "SQL", "aliases": ["sql", "t-sql", "pl/sql", "mysql", "sqlite"] },
+      { "id": "esco-go", "name": "Go", "aliases": ["golang", "go language"] },
+      { "id": "esco-r", "name": "R", "aliases": ["r programming", "rstudio", "ggplot2"] },
+      { "id": "esco-html-css", "name": "HTML/CSS", "aliases": ["html", "html5", "css", "css3", "tailwind", "tailwindcss"] },
+      { "id": "esco-bash", "name": "Bash/Shell", "aliases": ["bash", "shell scripting", "zsh", "linux cli"] }
+    ],
+    "Frameworks & Backend": [
+      { "id": "esco-react", "name": "React", "aliases": ["react", "reactjs", "react.js", "next.js", "nextjs"] },
+      { "id": "esco-node", "name": "Node.js", "aliases": ["node.js", "nodejs", "express", "expressjs", "nestjs"] },
+      { "id": "esco-fastapi", "name": "FastAPI", "aliases": ["fastapi", "uvicorn"] },
+      { "id": "esco-django", "name": "Django", "aliases": ["django", "drf"] },
+      { "id": "esco-flask", "name": "Flask", "aliases": ["flask"] },
+      { "id": "esco-spring", "name": "Spring Boot", "aliases": ["spring boot", "spring", "spring mvc"] },
+      { "id": "esco-rest", "name": "REST APIs", "aliases": ["rest", "rest api", "restful", "openapi", "swagger"] },
+      { "id": "esco-graphql", "name": "GraphQL", "aliases": ["graphql", "apollo"] },
+      { "id": "esco-auth", "name": "Authentication & Security", "aliases": ["jwt", "oauth", "oauth2", "rbac", "sso"] }
+    ],
+    "Data & AI/ML": [
+      { "id": "esco-pandas", "name": "Pandas & NumPy", "aliases": ["pandas", "numpy", "data wrangling"] },
+      { "id": "esco-sklearn", "name": "Scikit-learn", "aliases": ["scikit-learn", "sklearn", "xgboost", "lightgbm"] },
+      { "id": "esco-pytorch", "name": "PyTorch", "aliases": ["pytorch", "torch"] },
+      { "id": "esco-tensorflow", "name": "TensorFlow", "aliases": ["tensorflow", "keras"] },
+      { "id": "esco-nlp", "name": "NLP & LLMs", "aliases": ["nlp", "natural language processing", "transformers", "huggingface", "rag", "langchain", "llm", "llms", "prompt engineering"] },
+      { "id": "esco-spark", "name": "Apache Spark", "aliases": ["spark", "pyspark", "databricks"] },
+      { "id": "esco-airflow", "name": "Apache Airflow", "aliases": ["airflow", "dag", "etl", "elt", "data pipeline"] },
+      { "id": "esco-dbt", "name": "dbt", "aliases": ["dbt", "data build tool"] },
+      { "id": "esco-tableau", "name": "BI & Visualization", "aliases": ["tableau", "power bi", "powerbi", "looker", "matplotlib", "seaborn", "plotly"] },
+      { "id": "esco-stats", "name": "Statistics & A/B Testing", "aliases": ["statistics", "hypothesis testing", "a/b testing", "regression", "probability"] }
+    ],
+    "Cloud, Data Stores & DevOps": [
+      { "id": "esco-postgres", "name": "PostgreSQL", "aliases": ["postgresql", "postgres"] },
+      { "id": "esco-mongodb", "name": "MongoDB", "aliases": ["mongodb", "nosql", "mongoose"] },
+      { "id": "esco-redis", "name": "Redis", "aliases": ["redis", "caching"] },
+      { "id": "esco-docker", "name": "Docker", "aliases": ["docker", "containerization", "dockerfile"] },
+      { "id": "esco-k8s", "name": "Kubernetes", "aliases": ["kubernetes", "k8s", "helm"] },
+      { "id": "esco-aws", "name": "AWS", "aliases": ["aws", "amazon web services", "ec2", "s3", "lambda", "rds"] },
+      { "id": "esco-gcp", "name": "Google Cloud", "aliases": ["gcp", "google cloud", "bigquery", "cloud run"] },
+      { "id": "esco-cicd", "name": "CI/CD", "aliases": ["ci/cd", "github actions", "jenkins", "gitlab ci"] },
+      { "id": "esco-git", "name": "Git", "aliases": ["git", "github", "gitlab", "version control"] },
+      { "id": "esco-terraform", "name": "Terraform", "aliases": ["terraform", "iac", "infrastructure as code"] },
+      { "id": "esco-linux", "name": "Linux", "aliases": ["linux", "ubuntu", "unix"] }
+    ],
+    "Engineering & Product Practices": [
+      { "id": "esco-testing", "name": "Automated Testing", "aliases": ["unit testing", "pytest", "jest", "playwright", "cypress", "selenium", "tdd"] },
+      { "id": "esco-system-design", "name": "System Design", "aliases": ["system design", "microservices", "distributed systems", "kafka", "message queue"] },
+      { "id": "esco-agile", "name": "Agile & Product Thinking", "aliases": ["agile", "scrum", "jira", "product metrics", "kpi", "user research", "figma"] },
+      { "id": "esco-security", "name": "Application Security", "aliases": ["owasp", "cybersecurity", "penetration testing", "siem", "vulnerability assessment", "network security"] }
+    ]
+  }
+}
